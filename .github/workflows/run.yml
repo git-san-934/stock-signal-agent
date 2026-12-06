@@ -1,13 +1,7 @@
 name: Stock Signal Agent
 
 on:
-  schedule:
-    # 7:00 JST (平日) = 22:00 UTC (日〜木)
-    - cron: '0 22 * * 0-4'
-    # 12:00 JST (平日) = 03:00 UTC (月〜金)
-    - cron: '0 3 * * 1-5'
-    # 18:00 JST (平日) = 09:00 UTC (月〜金)
-    - cron: '0 9 * * 1-5'
+  # 定期実行は停止中(J-Quants APIの利用をやめたため。再開するには改修が必要)
   workflow_dispatch: {}  # 手動実行用
 
 permissions:
